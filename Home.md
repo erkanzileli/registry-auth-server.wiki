@@ -1,1 +1,1 @@
-Welcome to the registry-auth-server wiki!
+Welcome to the registry-auth-server wiki!!
